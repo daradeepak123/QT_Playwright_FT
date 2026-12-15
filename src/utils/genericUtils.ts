@@ -24,3 +24,6 @@ export async function retDataFromElement(ele: Locator):Promise<string> {
     return data
 
 }
+
+
+
